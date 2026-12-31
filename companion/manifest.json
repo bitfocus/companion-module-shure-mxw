@@ -5,8 +5,8 @@
 	"description": "",
 	"version": "0.0.0",
 	"license": "MIT",
-	"repository": "git+https://github.com/bitfocus/companion-module-shure-mwx.git",
-	"bugs": "https://github.com/bitfocus/companion-module-shure-mwx/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-shure-mxw.git",
+	"bugs": "https://github.com/bitfocus/companion-module-shure-mxw/issues",
 	"maintainers": [
 		{
 			"name": "Keith Rocheck",
